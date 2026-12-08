@@ -24,7 +24,7 @@
     <g><polygon points="54.00,214.00 396.00,214.00 402.00,220.00 60.00,220.00" fill="#101010" stroke="#262626" stroke-width="1" stroke-linejoin="round" /><polygon points="396.00,98.00 402.00,104.00 402.00,220.00 396.00,214.00" fill="#161616" stroke="#262626" stroke-width="1" stroke-linejoin="round" /><rect x="48.0" y="92.0" width="348.0" height="122.0" rx="10" fill="#0a0a0a" stroke="#262626" stroke-width="1.2" /></g>
     <g transform="translate(68.0, 112.0)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="3" x2="5" y2="15" /><circle cx="15" cy="5" r="2.5" /><circle cx="5" cy="17" r="2.5" /><path d="M15 7.5a7.5 7.5 0 0 1-7.5 7.5H5" /></g>
     <text x="94.0" y="128.0" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#ffffff">strike</text>
-    <text x="70.0" y="154.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#6b6b6b">PUSHED 2026-12-02  ·  34 COMMITS</text>
+    <text x="70.0" y="154.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#6b6b6b">PUSHED 2026-12-07  ·  33 COMMITS</text>
 
     <!-- Language Tag -->
     <rect x="68.0" y="176.0" width="104" height="22" rx="5" fill="#141414" stroke="#2a2a2a" stroke-width="1" />
