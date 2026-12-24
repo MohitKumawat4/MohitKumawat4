@@ -37,7 +37,7 @@
 
   <g><polygon points="430.00,162.00 776.00,162.00 781.00,167.00 435.00,167.00" fill="#101010" stroke="#262626" stroke-width="1" stroke-linejoin="round" /><polygon points="776.00,94.00 781.00,99.00 781.00,167.00 776.00,162.00" fill="#161616" stroke="#262626" stroke-width="1" stroke-linejoin="round" /><rect x="424" y="88" width="352" height="74" rx="10" fill="#0a0a0a" stroke="#262626" stroke-width="1.2" /></g>
   <text x="448" y="114" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" letter-spacing="1" fill="#6b6b6b">PRIMARY LANGUAGE SHARE</text>
-  <text x="448" y="143" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="21.5" font-weight="800" letter-spacing="-0.5" fill="#ffffff">79.3% TypeScript</text>
+  <text x="448" y="143" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="21.5" font-weight="800" letter-spacing="-0.5" fill="#ffffff">79.4% TypeScript</text>
   <rect x="668" y="122" width="86" height="24" rx="5" fill="#141414" stroke="#2a2a2a" />
   <text x="711" y="138" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#d4d4d4">5 STACKS</text>
 
@@ -56,7 +56,7 @@
   <text x="560" y="212" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#6b6b6b">VOLUME &amp; SHARE</text>
 
   <g clip-path="url(#lang_bar_clip_dark)">
-    <rect x="72.0" y="226" width="385.0" height="20" fill="#ffffff" /><rect x="459.0" y="226" width="59.0" height="20" fill="#10b981" /><rect x="520.0" y="226" width="24.4" height="20" fill="#a3a3a3" /><rect x="546.3" y="226" width="5.8" height="20" fill="#6b7280" /><rect x="554.1" y="226" width="4.0" height="20" fill="#3f3f46" />
+    <rect x="72.0" y="226" width="385.5" height="20" fill="#ffffff" /><rect x="459.5" y="226" width="59.0" height="20" fill="#10b981" /><rect x="520.5" y="226" width="24.4" height="20" fill="#a3a3a3" /><rect x="546.8" y="226" width="5.8" height="20" fill="#6b7280" /><rect x="554.6" y="226" width="4.0" height="20" fill="#3f3f46" />
     <rect x="-140" y="226" width="120" height="20" fill="url(#bar_shimmer_dark)">
       <animate attributeName="x" from="-140" to="620" dur="4.2s" repeatCount="indefinite" />
     </rect>
@@ -66,9 +66,9 @@
       <rect x="72" y="268" width="11" height="11" rx="3" fill="#ffffff" />
       <text x="92" y="278" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#ffffff">TypeScript</text>
       <rect x="218" y="270" width="184" height="7" rx="3.5" fill="#141414" stroke="#2a2a2a" stroke-width="0.6" />
-      <rect x="218" y="270" width="145.9" height="7" rx="3.5" fill="#ffffff" />
+      <rect x="218" y="270" width="146.1" height="7" rx="3.5" fill="#ffffff" />
       <text x="486" y="278" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#a3a3a3">3.7 MB</text>
-      <text x="560" y="278" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ffffff">79.3%</text>
+      <text x="560" y="278" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ffffff">79.4%</text>
     </g>
     <g>
       <rect x="72" y="298" width="11" height="11" rx="3" fill="#10b981" />
@@ -120,61 +120,61 @@
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="0.00s" repeatCount="indefinite" />
         <g stroke="#ffffff" stroke-width="1" stroke-linejoin="round"><polygon points="648.00,258.00 666.00,266.50 666.00,394.50 648.00,386.00" fill="#d4d4d4" /><polygon points="666.00,266.50 684.00,258.00 684.00,386.00 666.00,394.50" fill="#8a8a8a" /><polygon points="666.00,249.50 684.00,258.00 666.00,266.50 648.00,258.00" fill="#ffffff" /></g>
         <circle cx="666.0" cy="254.0" r="3" fill="#10b981" /><circle cx="666.0" cy="254.0" r="3" fill="none" stroke="#10b981" stroke-width="1.2"><animate attributeName="r" values="3;11;3" dur="2.4s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" repeatCount="indefinite" /></circle>
-        <text x="666.0" y="243.0" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">1339K</text>
+        <text x="666.0" y="243.0" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">1344K</text>
       </g>
       <text x="666.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">strike</text>
     </g>
     <g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="0.28s" repeatCount="indefinite" />
-        <g stroke="#ffffff" stroke-width="1" stroke-linejoin="round"><polygon points="732.00,319.32 750.00,327.82 750.00,394.50 732.00,386.00" fill="#d4d4d4" /><polygon points="750.00,327.82 768.00,319.32 768.00,386.00 750.00,394.50" fill="#8a8a8a" /><polygon points="750.00,310.82 768.00,319.32 750.00,327.82 732.00,319.32" fill="#ffffff" /></g>
+        <g stroke="#ffffff" stroke-width="1" stroke-linejoin="round"><polygon points="732.00,319.47 750.00,327.97 750.00,394.50 732.00,386.00" fill="#d4d4d4" /><polygon points="750.00,327.97 768.00,319.47 768.00,386.00 750.00,394.50" fill="#8a8a8a" /><polygon points="750.00,310.97 768.00,319.47 750.00,327.97 732.00,319.47" fill="#ffffff" /></g>
         
-        <text x="750.0" y="304.3" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">534K</text>
+        <text x="750.0" y="304.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">534K</text>
       </g>
       <text x="750.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">OM</text>
     </g>
     <g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="0.56s" repeatCount="indefinite" />
-        <g stroke="#d4d4d4" stroke-width="1" stroke-linejoin="round"><polygon points="816.00,320.92 834.00,329.42 834.00,394.50 816.00,386.00" fill="#a3a3a3" /><polygon points="834.00,329.42 852.00,320.92 852.00,386.00 834.00,394.50" fill="#666666" /><polygon points="834.00,312.42 852.00,320.92 834.00,329.42 816.00,320.92" fill="#e5e5e5" /></g>
+        <g stroke="#d4d4d4" stroke-width="1" stroke-linejoin="round"><polygon points="816.00,321.07 834.00,329.57 834.00,394.50 816.00,386.00" fill="#a3a3a3" /><polygon points="834.00,329.57 852.00,321.07 852.00,386.00 834.00,394.50" fill="#666666" /><polygon points="834.00,312.57 852.00,321.07 834.00,329.57 816.00,321.07" fill="#e5e5e5" /></g>
         
-        <text x="834.0" y="305.9" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">513K</text>
+        <text x="834.0" y="306.1" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">513K</text>
       </g>
       <text x="834.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">forge</text>
     </g>
     <g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="0.84s" repeatCount="indefinite" />
-        <g stroke="#d4d4d4" stroke-width="1" stroke-linejoin="round"><polygon points="900.00,326.25 918.00,334.75 918.00,394.50 900.00,386.00" fill="#a3a3a3" /><polygon points="918.00,334.75 936.00,326.25 936.00,386.00 918.00,394.50" fill="#666666" /><polygon points="918.00,317.75 936.00,326.25 918.00,334.75 900.00,326.25" fill="#e5e5e5" /></g>
+        <g stroke="#d4d4d4" stroke-width="1" stroke-linejoin="round"><polygon points="900.00,326.38 918.00,334.88 918.00,394.50 900.00,386.00" fill="#a3a3a3" /><polygon points="918.00,334.88 936.00,326.38 936.00,386.00 918.00,394.50" fill="#666666" /><polygon points="918.00,317.88 936.00,326.38 918.00,334.88 900.00,326.38" fill="#e5e5e5" /></g>
         
-        <text x="918.0" y="311.3" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">443K</text>
+        <text x="918.0" y="311.4" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">443K</text>
       </g>
       <text x="918.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">resume</text>
     </g>
     <g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="1.12s" repeatCount="indefinite" />
-        <g stroke="#a3a3a3" stroke-width="1" stroke-linejoin="round"><polygon points="984.00,334.10 1002.00,342.60 1002.00,394.50 984.00,386.00" fill="#737373" /><polygon points="1002.00,342.60 1020.00,334.10 1020.00,386.00 1002.00,394.50" fill="#454545" /><polygon points="1002.00,325.60 1020.00,334.10 1002.00,342.60 984.00,334.10" fill="#a3a3a3" /></g>
+        <g stroke="#a3a3a3" stroke-width="1" stroke-linejoin="round"><polygon points="984.00,334.20 1002.00,342.70 1002.00,394.50 984.00,386.00" fill="#737373" /><polygon points="1002.00,342.70 1020.00,334.20 1020.00,386.00 1002.00,394.50" fill="#454545" /><polygon points="1002.00,325.70 1020.00,334.20 1002.00,342.70 984.00,334.20" fill="#a3a3a3" /></g>
         
-        <text x="1002.0" y="319.1" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">340K</text>
+        <text x="1002.0" y="319.2" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">340K</text>
       </g>
       <text x="1002.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">ultima</text>
     </g>
     <g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" begin="1.40s" repeatCount="indefinite" />
-        <g stroke="#a3a3a3" stroke-width="1" stroke-linejoin="round"><polygon points="1068.00,340.27 1086.00,348.77 1086.00,394.50 1068.00,386.00" fill="#737373" /><polygon points="1086.00,348.77 1104.00,340.27 1104.00,386.00 1086.00,394.50" fill="#454545" /><polygon points="1086.00,331.77 1104.00,340.27 1086.00,348.77 1068.00,340.27" fill="#a3a3a3" /></g>
+        <g stroke="#a3a3a3" stroke-width="1" stroke-linejoin="round"><polygon points="1068.00,340.34 1086.00,348.84 1086.00,394.50 1068.00,386.00" fill="#737373" /><polygon points="1086.00,348.84 1104.00,340.34 1104.00,386.00 1086.00,394.50" fill="#454545" /><polygon points="1086.00,331.84 1104.00,340.34 1086.00,348.84 1068.00,340.34" fill="#a3a3a3" /></g>
         
         <text x="1086.0" y="325.3" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#ffffff">259K</text>
       </g>
       <text x="1086.0" y="413" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" fill="#a3a3a3">frostcart</text>
     </g>
   
-    <path d="M 666.0,252.0 L 750.0,313.3 L 834.0,314.9 L 918.0,320.3 L 1002.0,328.1 L 1086.0,334.3" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.8">
+    <path d="M 666.0,252.0 L 750.0,313.5 L 834.0,315.1 L 918.0,320.4 L 1002.0,328.2 L 1086.0,334.3" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.8">
       <animate attributeName="stroke-dashoffset" from="36" to="0" dur="2.2s" repeatCount="indefinite" />
     </path>
     <circle r="3.4" fill="#10b981">
-      <animateMotion path="M 666.0,252.0 L 750.0,313.3 L 834.0,314.9 L 918.0,320.3 L 1002.0,328.1 L 1086.0,334.3" dur="4.2s" repeatCount="indefinite" />
+      <animateMotion path="M 666.0,252.0 L 750.0,313.5 L 834.0,315.1 L 918.0,320.4 L 1002.0,328.2 L 1086.0,334.3" dur="4.2s" repeatCount="indefinite" />
     </circle>
 
   <!-- Row 3: Recent Code Diff & File Impact Stream -->
